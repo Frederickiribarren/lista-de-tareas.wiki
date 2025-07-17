@@ -1,8 +1,12 @@
 # Lista de Tareas Moderna - Una PWA con Firebase
 
-Este proyecto es una aplicación web progresiva (PWA) para la gestión de tareas, construida con HTML, CSS y JavaScript puro, y potenciada por Firebase para la autenticación y la base de datos en tiempo real. La aplicación es completamente funcional sin conexión, instalable en dispositivos móviles y de escritorio, y cuenta con un sistema de despliegue automático.
+![Banner de la Aplicación](https://via.placeholder.com/1200x400/6a11cb/FFFFFF?text=Lista+de+Tareas+Moderna)
 
-## Características Principales
+Este proyecto es una **aplicación web progresiva (PWA)** para la gestión de tareas, construida con **HTML, CSS y JavaScript puro**, y potenciada por **Firebase** para la autenticación y la base de datos en tiempo real. La aplicación es completamente funcional sin conexión, instalable en dispositivos móviles y de escritorio, y cuenta con un sistema de despliegue automático.
+
+[![Estado del Despliegue](https://github.com/Frederickiribarren/lista-de-tareas/actions/workflows/deploy.yml/badge.svg)](https://github.com/Frederickiribarren/lista-de-tareas/actions/workflows/deploy.yml)
+
+## ✨ Características Principales
 
 - **Autenticación de Usuarios**: Sistema de inicio de sesión y registro seguro con Firebase Auth.
 - **Gestión de Tareas**: Crea, mueve y elimina tareas en tres estados: Pendientes, En Progreso y Terminadas.
@@ -13,19 +17,16 @@ Este proyecto es una aplicación web progresiva (PWA) para la gestión de tareas
 - **Notificaciones de Actualización**: Avisa al usuario cuando hay una nueva versión disponible y permite actualizar con un solo clic.
 - **Exportación a PDF**: Permite descargar la lista de tareas actual en formato PDF.
 
-## Tecnologías Utilizadas
+## 🛠️ Tecnologías Utilizadas
 
-- **HTML5**
-- **CSS3** (con variables para un diseño temático)
-- **JavaScript (ES6+)**
-- **Firebase**:
-    - Authentication
-    - Firestore (Base de datos NoSQL)
-- **SweetAlert2**: Para diálogos y notificaciones elegantes.
-- **html2pdf.js**: Para la funcionalidad de exportación a PDF.
-- **GitHub Actions**: Para la Integración y Despliegue Continuo (CI/CD).
+- **Frontend**: HTML5, CSS3 (con variables), JavaScript (ES6+)
+- **Backend y Base de Datos**: Firebase (Authentication, Firestore)
+- **Librerías**:
+    - [SweetAlert2](https://sweetalert2.github.io/): Para diálogos y notificaciones elegantes.
+    - [html2pdf.js](https://github.com/eKoopmans/html2pdf.js): Para la funcionalidad de exportación a PDF.
+- **DevOps**: [GitHub Actions](https://github.com/features/actions) para Integración y Despliegue Continuo (CI/CD).
 
-## Instalación y Uso
+## 🚀 Instalación y Uso
 
 Para ejecutar este proyecto en tu entorno local, sigue estos pasos:
 
@@ -45,7 +46,7 @@ Para ejecutar este proyecto en tu entorno local, sigue estos pasos:
     - La forma más sencilla de ejecutar el proyecto es usando una extensión de servidor en vivo para tu editor de código, como **Live Server** para Visual Studio Code.
     - Haz clic derecho en `index.html` y selecciona "Open with Live Server".
 
-## Proceso de Desarrollo y Commits Relevantes
+## 📈 Proceso de Desarrollo y Commits Relevantes
 
 Este proyecto fue un proceso iterativo. A continuación, se destacan los commits más importantes que marcaron la evolución de la aplicación.
 
@@ -72,4 +73,3 @@ Este proyecto fue un proceso iterativo. A continuación, se destacan los commits
 
 - **`fix: Implement Firestore security rules`**:
     - **Descripción**: Se añadieron reglas de seguridad en `firestore.rules` para garantizar que cada usuario solo pueda acceder y modificar sus propias tareas, solucionando una vulnerabilidad crítica.
-
